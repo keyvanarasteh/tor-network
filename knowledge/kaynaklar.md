@@ -14,6 +14,11 @@
 | K9 | `man tor` (yerel, Tor 0.4.9.11) | Birincil; okundu |
 | K10 | https://spec.torproject.org/proposals/236-single-guard-node.txt | Birincil ama eski öneri; arama özeti üzerinden |
 | K11 | https://www-users.cs.umn.edu/%7Ehopper/single_guard.pdf | Akademik; arama özeti üzerinden |
+| R1 | https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-23589 | NVD kaydı; API'den okundu |
+| R2 | https://gitlab.torproject.org/tpo/core/tor/-/issues/40730 | Birincil; yalnızca sayfa başlığı okundu |
+| R3 | https://gitlab.torproject.org/tpo/core/tor/-/raw/release-0.4.7/ReleaseNotes | Birincil; 0.4.7.13 ve 0.4.8.1-alpha girdileri okundu |
+| R4 | https://gitlab.torproject.org/tpo/core/tor/-/commit/a282145b3634547ab84ccd959d0537c021ff7ffc | Birincil; düzeltme, 9155e084 commit'i ve tor-0.4.7.12 / 0.4.7.13 `proto_socks.c`, `test_socks.c` okundu |
+| R5 | https://gitlab.torproject.org/tpo/core/tor/-/raw/tor-0.4.7.12/doc/man/tor.1.txt | Birincil; SafeSocks girdisi okundu |
 
 ## Doğrulanamayanlar
 
