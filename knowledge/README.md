@@ -23,6 +23,7 @@ Tor'un arkasındaki kuruluş **The Tor Project, Inc.**'dir: ABD'de kayıtlı, 50
 | [tor-cve-infografik.html](tor-cve-infografik.html) | CVE'lerin önem sırasıyla görseli |
 | [09-cve-kim-neyi-gordu.md](09-cve-kim-neyi-gordu.md) | CVE'ler hangi gözlemciye ne gösterdi |
 | [tor-cve-kim-neyi-gordu.html](tor-cve-kim-neyi-gordu.html) | Aynı konunun hareketli görseli |
+| [10-cve-2023-23589-rapor.md](10-cve-2023-23589-rapor.md) | CVE-2023-23589 (SafeSocks) analiz raporu |
 | [kaynaklar.md](kaynaklar.md) | Kaynaklar, güvenilirlik, açık noktalar |
 
 Metindeki `[K1]` gibi etiketler [kaynaklar.md](kaynaklar.md) dosyasına işaret eder.
